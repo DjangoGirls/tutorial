@@ -25,7 +25,8 @@ In your macOS or Linux console, you should run the following command. **Don't fo
 (myvenv) ~/djangogirls$ django-admin startproject mysite .
 ```
 
-> The period `.` is crucial because it tells the script to install Django in your current directory (for which the period `.` is a short-hand reference).
+> The final dot (`.`) stands for the current directory.
+> It tells Django to create `manage.py` and the `mysite` folder inside `djangogirls`.
 
 > **Note** When typing the command above, remember that you only type the part which starts by `django-admin`.
 The `(myvenv) ~/djangogirls$` part shown here is just example of the prompt that will be inviting your input on your command line.
@@ -40,14 +41,15 @@ On Windows you should run the following command. **(Don't forget to add the peri
 ```
 (myvenv) C:\Users\Name\djangogirls> django-admin.exe startproject mysite .
 ```
-> The period `.` is crucial because it tells the script to install Django in your current directory (for which the period `.` is a short-hand reference).
+> The final dot (`.`) stands for the current directory.
+> It tells Django to create `manage.py` and the `mysite` folder inside `djangogirls`.
 
 > **Note** When typing the command above, remember that you only type the part which starts by `django-admin.exe`.
 The `(myvenv) C:\Users\Name\djangogirls>` part shown here is just example of the prompt that will be inviting your input on your command line.
 
 <!--endsec-->
 
-`django-admin.py` is a script that will create the directories and files for you. You should now have a directory structure which looks like this:
+After you run `startproject`, your `djangogirls` directory should look like this:
 
 ```
 djangogirls
