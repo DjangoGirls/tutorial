@@ -25,7 +25,10 @@ In your macOS or Linux console, you should run the following command. **Don't fo
 (myvenv) ~/djangogirls$ django-admin startproject mysite .
 ```
 
-> The period `.` is crucial because it tells the script to install Django in your current directory (for which the period `.` is a short-hand reference).
+> For this tutorial, the period/dot `.` is crucial and must not be omitted:
+> `.` is a shorthand for the current directory.
+> `django-admin startproject` takes a project name (we've chosen `mysite`) and an optional destination directory.
+> With the `.` we tell Django to create the project in the current `djangogirls` directory, rather than in a new subdirectory.
 
 > **Note** When typing the command above, remember that you only type the part which starts by `django-admin`.
 The `(myvenv) ~/djangogirls$` part shown here is just example of the prompt that will be inviting your input on your command line.
@@ -40,14 +43,17 @@ On Windows you should run the following command. **(Don't forget to add the peri
 ```
 (myvenv) C:\Users\Name\djangogirls> django-admin.exe startproject mysite .
 ```
-> The period `.` is crucial because it tells the script to install Django in your current directory (for which the period `.` is a short-hand reference).
+> For this tutorial, the period/dot `.` is crucial and must not be omitted:
+> `.` is a shorthand for the current directory.
+> `django-admin startproject` takes a project name (we've chosen `mysite`) and an optional destination directory.
+> With the `.` we tell Django to create the project in the current `djangogirls` directory, rather than in a new subdirectory.
 
 > **Note** When typing the command above, remember that you only type the part which starts by `django-admin.exe`.
 The `(myvenv) C:\Users\Name\djangogirls>` part shown here is just example of the prompt that will be inviting your input on your command line.
 
 <!--endsec-->
 
-`django-admin.py` is a script that will create the directories and files for you. You should now have a directory structure which looks like this:
+Now that you've run `django-admin startproject mysite .`, your `djangogirls` directory should have a directory structure like this:
 
 ```
 djangogirls
